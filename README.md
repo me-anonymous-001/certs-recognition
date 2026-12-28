@@ -6,5 +6,4 @@ Browse the folders or open any certificate file to view details.
 Kindly explore!
 
 ---
-
-## 📂 Repository structure
+## Thank You!!!
